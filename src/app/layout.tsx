@@ -32,7 +32,7 @@
 //     </html>
 //   );
 // }
-
+import { Analytics } from "@vercel/analytics/next"
 import './globals.css'
 export  const metadata = {
   title: 'Alpha Beauty Pvt Ltd - Premium Herbal Beauty Soaps',
@@ -46,7 +46,9 @@ export default function RootLayout({ children }) {
       <head>
   
 </head>
-      <body>{children}</body>
+      <body>{children}
+      <Analytics />
+      </body>
     </html>
   )
 }
