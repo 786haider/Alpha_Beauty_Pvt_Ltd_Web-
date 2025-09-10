@@ -40,8 +40,6 @@ export  const metadata = {
   keywords: 'beauty soap, herbal soap, acne removal, scar removal, spots removal, Pakistan, Karachi',
   icon: 'https://r.search.yahoo.com/_ylt=AwrgMWxYrrlohPMCbUZXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1758208856/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2ffresh-and-vibrant-green-leaf--69594756735196112%2f/RK=2/RS=HgbJbW62tk9tJfHxIPXK_MRg7fk-',
 }
-
-
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
